@@ -1,0 +1,2237 @@
+{
+ "version": 1,
+ "ciudad": "Maicao",
+ "promo": {
+  "etiqueta": "Promociones",
+  "titulo": "Los mejores sabores",
+  "subtitulo": "en un solo lugar",
+  "imagen": "res:banner_pollo",
+  "boton": "Explorar"
+ },
+ "categorias": [
+  {
+   "id": "burgers",
+   "nombre": "Burgers",
+   "icono": "res:cat_hamburguesa"
+  },
+  {
+   "id": "pizzas",
+   "nombre": "Pizzas",
+   "icono": "res:cat_pizza"
+  },
+  {
+   "id": "perros",
+   "nombre": "Perros",
+   "icono": "res:cat_perro_caliente"
+  },
+  {
+   "id": "salchipapas",
+   "nombre": "Salchipapas",
+   "icono": "res:cat_salchipapa"
+  },
+  {
+   "id": "pollo",
+   "nombre": "Pollo",
+   "icono": "res:cat_pollo"
+  },
+  {
+   "id": "arepas",
+   "nombre": "Arepas",
+   "icono": "res:cat_arepa"
+  },
+  {
+   "id": "empanadas",
+   "nombre": "Empanadas",
+   "icono": "res:cat_empanada"
+  },
+  {
+   "id": "asados",
+   "nombre": "Asados",
+   "icono": "res:cat_asado"
+  },
+  {
+   "id": "fritos",
+   "nombre": "Fritos",
+   "icono": "res:cat_fritos"
+  },
+  {
+   "id": "asiatica",
+   "nombre": "Comida asiática",
+   "icono": "res:cat_comida_asiatica"
+  },
+  {
+   "id": "jugos",
+   "nombre": "Jugos",
+   "icono": "res:cat_jugo"
+  },
+  {
+   "id": "dulces",
+   "nombre": "Dulces",
+   "icono": "res:cat_dulces"
+  },
+  {
+   "id": "arabe",
+   "nombre": "Árabe",
+   "icono": "res:cat_arabe"
+  },
+  {
+   "id": "tipica",
+   "nombre": "Típica",
+   "icono": "res:cat_tipica"
+  },
+  {
+   "id": "mariscos",
+   "nombre": "Mariscos",
+   "icono": "res:cat_mariscos"
+  },
+  {
+   "id": "panaderia",
+   "nombre": "Panadería",
+   "icono": "res:cat_pan"
+  },
+  {
+   "id": "heladeria",
+   "nombre": "Helados",
+   "icono": "res:cat_helado"
+  },
+  {
+   "id": "cafe",
+   "nombre": "Café",
+   "icono": "res:cat_cafe"
+  }
+ ],
+ "locales": [
+  {
+   "id": "bacon57burger",
+   "nombre": "Bacon57burger",
+   "categorias": [
+    "burgers",
+    "asados"
+   ],
+   "tipo": "Hamburguesas · Costillas · Carnes · Perros",
+   "direccion": "Kra 15 # 14-27, local 2",
+   "telefono": "321 594 4870",
+   "whatsapp": "321 594 4870",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "11:00",
+     "cierra": "22:30"
+    }
+   ],
+   "verificado": false,
+   "redes": "https://www.instagram.com/bacon57burger/",
+   "creditoFotos": "@bacon57burger",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-08",
+   "lat": 11.378766,
+   "lng": -72.242051,
+   "fotos": [
+    "res:foto_bacon57"
+   ],
+   "menu": [
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa tradicional",
+     "precio": 23000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa Bacon 57",
+     "precio": 27000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Choriburger",
+     "precio": 30000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa doble carne",
+     "precio": 33000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Rib 57",
+     "precio": 33000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa española",
+     "precio": 34000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Rellenita",
+     "precio": 37000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Doble española",
+     "precio": 38000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Rellenita XL",
+     "precio": 40000
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Perro americano",
+     "precio": 20000
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Perro suizo",
+     "precio": 20000
+    },
+    {
+     "seccion": "Alitas y carnes",
+     "nombre": "Alitas",
+     "precio": 28000
+    },
+    {
+     "seccion": "Alitas y carnes",
+     "nombre": "Costilla BBQ",
+     "precio": 45000
+    },
+    {
+     "seccion": "Alitas y carnes",
+     "nombre": "Churrasco angus nacional",
+     "precio": 49000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Papas francesas",
+     "precio": 10000
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Hamburguesa doble con tocineta",
+     "precio": 0,
+     "descripcion": "Foto de su Instagram. Pregunta cuál es y su precio por WhatsApp.",
+     "recomendado": true,
+     "foto": "res:plato_bacon57_bacon57"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Hamburguesa con costilla",
+     "precio": 0,
+     "descripcion": "Foto de su Instagram. Pregunta cuál es y su precio por WhatsApp.",
+     "foto": "res:plato_bacon57_rib57"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Hamburguesa doble",
+     "precio": 0,
+     "descripcion": "Foto de su Instagram. Pregunta cuál es y su precio por WhatsApp.",
+     "foto": "res:plato_bacon57_doble"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Costillas ahumadas",
+     "precio": 0,
+     "descripcion": "Foto de su Instagram. Pregunta el precio por WhatsApp.",
+     "recomendado": true,
+     "foto": "res:plato_bacon57_costilla"
+    }
+   ]
+  },
+  {
+   "id": "cali-pollos-maicao",
+   "nombre": "Cali Pollos Maicao",
+   "categorias": [
+    "pollo"
+   ],
+   "tipo": "Pollo asado · Pollo broaster · Sopas",
+   "direccion": "Carrera 16 #16-60",
+   "telefono": "311 297 3599",
+   "verificado": false,
+   "redes": "https://www.instagram.com/maicaocalipollos/",
+   "creditoFotos": "Asadero Cali Pollo",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-09",
+   "logo": "res:logo_calipollos",
+   "fotos": [
+    "res:foto_calipollos"
+   ],
+   "menu": [
+    {
+     "seccion": "Pollo asado",
+     "nombre": "Pollo asado entero",
+     "precio": 34000,
+     "recomendado": true,
+     "foto": "res:plato_calipollos_asado_entero"
+    },
+    {
+     "seccion": "Pollo asado",
+     "nombre": "Medio pollo asado",
+     "precio": 17000
+    },
+    {
+     "seccion": "Pollo asado",
+     "nombre": "Cuarto de pollo asado",
+     "precio": 8500
+    },
+    {
+     "seccion": "Pollo broaster",
+     "nombre": "Pollo broaster entero",
+     "precio": 36000
+    },
+    {
+     "seccion": "Pollo broaster",
+     "nombre": "Medio pollo broaster",
+     "precio": 18000
+    },
+    {
+     "seccion": "Pollo broaster",
+     "nombre": "Cuarto de pollo broaster",
+     "precio": 9000
+    },
+    {
+     "seccion": "Sopas",
+     "nombre": "Sopa de menudencia",
+     "precio": 6000
+    },
+    {
+     "seccion": "Sopas",
+     "nombre": "Sopa de costilla",
+     "precio": 7000
+    },
+    {
+     "seccion": "Bandejas especiales",
+     "nombre": "Bandeja especial de pollo asado",
+     "precio": 12500,
+     "foto": "res:plato_calipollos_bandeja_asado"
+    },
+    {
+     "seccion": "Bandejas especiales",
+     "nombre": "Bandeja especial de pollo broaster",
+     "precio": 13500,
+     "foto": "res:plato_calipollos_bandeja_broaster"
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Papa francesa",
+     "precio": 1000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Papa cocida",
+     "precio": 2000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de arepa",
+     "precio": 2000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de arroz",
+     "precio": 2000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Ensalada tradicional",
+     "precio": 2000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Ensalada agridulce",
+     "precio": 2000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 3.125 litros",
+     "precio": 10000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 1,5 litros",
+     "precio": 7000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 400 ml",
+     "precio": 4000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 300 ml",
+     "precio": 3000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Jugo Hit litro",
+     "precio": 6000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Jugo Hit 500 ml",
+     "precio": 4000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Jugo Hit 350 ml",
+     "precio": 3000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Agua",
+     "precio": 3000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Speed",
+     "precio": 3000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Soda",
+     "precio": 3500
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Cerveza",
+     "precio": 4500
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Pollo asado con papa cocida",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "foto": "res:plato_calipollos_medio_asado"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Presa de pollo asado con papas",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "foto": "res:plato_calipollos_cuarto_asado"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Pollo broaster",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "recomendado": true,
+     "foto": "res:plato_calipollos_broaster_entero"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Pollo broaster con papa cocida",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "foto": "res:plato_calipollos_medio_broaster"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Presa de pollo broaster con papas",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "foto": "res:plato_calipollos_cuarto_broaster"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Sopa",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. Pregunta la porción y el precio por WhatsApp.",
+     "foto": "res:plato_calipollos_sopa"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Plato de papas a la francesa",
+     "precio": 0,
+     "descripcion": "Foto de su catálogo. La porción adicional cuesta $1.000; pregunta por este plato por WhatsApp.",
+     "foto": "res:plato_calipollos_papa_francesa"
+    }
+   ]
+  },
+  {
+   "id": "aroma-cafe-kepein",
+   "nombre": "Aroma Café Kepein",
+   "categorias": [
+    "cafe",
+    "heladeria"
+   ],
+   "tipo": "Café · Postres · Repostería",
+   "descripcion": "Cafetería con café caliente y frío, malteadas, nevados, repostería, croissants, waffles y crepes.",
+   "direccion": "Calle 6 # 14-07, Parque Boscán",
+   "barrio": "Boscán",
+   "telefono": "321 874 9060",
+   "whatsapp": "321 874 9060",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "14:00",
+     "cierra": "22:00"
+    }
+   ],
+   "verificado": false,
+   "domicilio": true,
+   "redes": "https://vinapp.co/aroma-cafe-kepein",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "logo": "res:logo_aromacafe",
+   "fotos": [
+    "res:foto_aromacafe"
+   ],
+   "menu": [
+    {
+     "seccion": "Café caliente",
+     "nombre": "Americano 7 oz",
+     "precio": 7000
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Americano 9 oz",
+     "precio": 7500
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Americano campesino 7 oz",
+     "precio": 8000
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Espresso",
+     "precio": 6500
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Espresso doble",
+     "precio": 7500
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Espresso macchiato",
+     "precio": 8000
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Macchiato de arequipe",
+     "precio": 8500
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Espresso vienés",
+     "precio": 8000
+    },
+    {
+     "seccion": "Café caliente",
+     "nombre": "Espresso cortado",
+     "precio": 8000
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino 7 oz",
+     "precio": 7500,
+     "descripcion": "Espresso con leche vaporizada."
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino 9 oz",
+     "precio": 8500,
+     "descripcion": "Espresso con leche vaporizada."
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino irlandés 9 oz",
+     "precio": 10500,
+     "descripcion": "Con salsa irlandesa."
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino de masmelo 9 oz",
+     "precio": 10000,
+     "descripcion": "Con toppings de masmelos."
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino de pistacho 9 oz",
+     "precio": 14000,
+     "recomendado": true
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Cappuccino chai 9 oz",
+     "precio": 11000
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte 9 oz",
+     "precio": 8000
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte mocca 9 oz",
+     "precio": 9500
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte de arequipe 9 oz",
+     "precio": 10000
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte de caramelo 9 oz",
+     "precio": 9500
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte vainicanela 9 oz",
+     "precio": 9500
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Latte Baileys 9 oz",
+     "precio": 13000
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Leche dorada 9 oz",
+     "precio": 13000,
+     "descripcion": "Con cúrcuma y jengibre."
+    },
+    {
+     "seccion": "Cappuccino y latte",
+     "nombre": "Flat white 9 oz",
+     "precio": 9000
+    },
+    {
+     "seccion": "Té",
+     "nombre": "Té primaveral",
+     "precio": 9500,
+     "descripcion": "Piña, jengibre, naranja y tomate de árbol, con stevia."
+    },
+    {
+     "seccion": "Té",
+     "nombre": "Té de frutos rojos",
+     "precio": 9500
+    },
+    {
+     "seccion": "Té",
+     "nombre": "Té de frutos amarillos",
+     "precio": 9500,
+     "descripcion": "Piña, banano, mango, naranja y maracuyá."
+    },
+    {
+     "seccion": "Té",
+     "nombre": "Té matcha 9 oz",
+     "precio": 13000,
+     "descripcion": "Con leche caliente."
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Frappuccino (granizado de café)",
+     "precio": 12000,
+     "descripcion": "Café de la Sierra Nevada granizado.",
+     "recomendado": true
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Latte frío",
+     "precio": 13000
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Mocca frío",
+     "precio": 13500
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Matcha frío 16 oz",
+     "precio": 16000
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Matcha strawberry",
+     "precio": 18000
+    },
+    {
+     "seccion": "Bebidas frías",
+     "nombre": "Chai frío",
+     "precio": 12000
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Malteada (fresa, vainilla, arequipe, chicle u oreo)",
+     "precio": 16000,
+     "descripcion": "Especial: $18.500."
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Malteada de chocolate o brownie",
+     "precio": 18000,
+     "descripcion": "Especial: $20.500."
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Nevado de café 16 oz",
+     "precio": 17000
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Nevado de arequipe o chocolate 16 oz",
+     "precio": 18000
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Nevado oreo o brownie 16 oz",
+     "precio": 19000
+    },
+    {
+     "seccion": "Malteadas y nevados",
+     "nombre": "Nevado Baileys 16 oz",
+     "precio": 20000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Chocofrappé",
+     "precio": 11000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Frappé de fresa",
+     "precio": 12000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Frappé de mandarina o maracuyá",
+     "precio": 10000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Limonada natural",
+     "precio": 10000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Limonada cerezada",
+     "precio": 12000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Limonada de yerbabuena",
+     "precio": 12000
+    },
+    {
+     "seccion": "Frappés y limonadas",
+     "nombre": "Limonada de coco",
+     "precio": 14000
+    },
+    {
+     "seccion": "Postres",
+     "nombre": "Affogato",
+     "precio": 12000,
+     "descripcion": "Helado de vainilla con espresso caliente."
+    },
+    {
+     "seccion": "Postres",
+     "nombre": "Helado Aroma Café",
+     "precio": 15000,
+     "descripcion": "Helado de cappuccino con arequipe y salsa de la casa."
+    },
+    {
+     "seccion": "Postres",
+     "nombre": "Brownie con helado",
+     "precio": 13500,
+     "descripcion": "Contiene maní.",
+     "recomendado": true
+    },
+    {
+     "seccion": "Postres",
+     "nombre": "Helado con fruta",
+     "precio": 12000
+    },
+    {
+     "seccion": "Postres",
+     "nombre": "Cholao caleño",
+     "precio": 19000,
+     "descripcion": "Raspado de hielo, helado, frutas y salsas."
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Galleta New York (red velvet, oreo, café o pie de limón)",
+     "precio": 10000
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Galleta de pistacho New York",
+     "precio": 13000
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Rollo de canela",
+     "precio": 9500
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Brownie cheesecake",
+     "precio": 9500
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Muffin de queso o red velvet",
+     "precio": 5000
+    },
+    {
+     "seccion": "Repostería",
+     "nombre": "Porción de torta de zanahoria o brigadeiro",
+     "precio": 15000
+    },
+    {
+     "seccion": "Pastelería francesa",
+     "nombre": "Dedito de hojaldre (queso, bocadillo o ranchero)",
+     "precio": 7000
+    },
+    {
+     "seccion": "Pastelería francesa",
+     "nombre": "Pastelito de pollo",
+     "precio": 7000
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Croissant de pollo",
+     "precio": 24000
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Croissant de atún",
+     "precio": 23000
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Croissant de Nutella y almendra",
+     "precio": 18500
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Sándwich de jamón y queso",
+     "precio": 20000
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Sándwich de lomito de res",
+     "precio": 29000
+    },
+    {
+     "seccion": "Croissants y sándwiches",
+     "nombre": "Sándwich pulled pork",
+     "precio": 23500
+    },
+    {
+     "seccion": "Waffles y crepes",
+     "nombre": "Waffle tradicional con Nutella o miel",
+     "precio": 16500
+    },
+    {
+     "seccion": "Waffles y crepes",
+     "nombre": "Waffle con frutas y helado",
+     "precio": 20000
+    },
+    {
+     "seccion": "Waffles y crepes",
+     "nombre": "Crepe de jamón y queso",
+     "precio": 19000
+    },
+    {
+     "seccion": "Waffles y crepes",
+     "nombre": "Crepe de pollo, queso y champiñón",
+     "precio": 27000
+    },
+    {
+     "seccion": "Waffles y crepes",
+     "nombre": "Crepe de Nutella",
+     "precio": 19000
+    },
+    {
+     "seccion": "Ensaladas",
+     "nombre": "Ensalada César",
+     "precio": 30000,
+     "descripcion": "Lechuga romana, crutones, cherrys, pollo y parmesano."
+    },
+    {
+     "seccion": "Menú infantil",
+     "nombre": "Mini waffle con frutas y helado",
+     "precio": 13000
+    },
+    {
+     "seccion": "Menú infantil",
+     "nombre": "Mini waffle de jamón y queso",
+     "precio": 15000
+    },
+    {
+     "seccion": "Micheladas",
+     "nombre": "Michelada tradicional",
+     "precio": 12000
+    },
+    {
+     "seccion": "Micheladas",
+     "nombre": "Michelada de frutos rojos o amarillos",
+     "precio": 15000
+    }
+   ]
+  },
+  {
+   "id": "la-casa-de-rinels",
+   "nombre": "La Casa de Rinels",
+   "categorias": [
+    "salchipapas",
+    "perros",
+    "burgers"
+   ],
+   "tipo": "Salchipapas · Perros · Hamburguesas · Asados",
+   "descripcion": "Comidas rápidas: salchipapas, perros, hamburguesas, mazorcas, asados y chuzos. También tiene local en el Kalaira Mall.",
+   "direccion": "Carrera 15 # 3-46",
+   "barrio": "Boscán",
+   "telefono": "605 726 1191",
+   "whatsapp": "301 709 0160",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "17:00",
+     "cierra": "23:55"
+    }
+   ],
+   "verificado": false,
+   "domicilio": true,
+   "redes": "https://www.instagram.com/lacasaderinels/",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-09",
+   "logo": "res:logo_rinels",
+   "menu": [
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa doble carne",
+     "precio": 33000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa carne",
+     "precio": 23500
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa pollo",
+     "precio": 25500
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa especial de carne",
+     "precio": 32000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa especial de pollo",
+     "precio": 32000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa mixta",
+     "precio": 37500
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa mixta especial",
+     "precio": 40000,
+     "recomendado": true
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa aplanadora",
+     "precio": 35000
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Combo hamburguesa",
+     "precio": 30000,
+     "descripcion": "Hamburguesa, papas a la francesa y gaseosa."
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa sencilla",
+     "precio": 17000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa sencilla con salchicha de pollo",
+     "precio": 19000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa bandeja",
+     "precio": 21000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa suiza",
+     "precio": 26000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipollo",
+     "precio": 34000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa suiza con ranchera",
+     "precio": 34000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Butipapa",
+     "precio": 25000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa ranchera",
+     "precio": 34000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa especial",
+     "precio": 29000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipollo con ranchera",
+     "precio": 36000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Rinel's súper especial",
+     "precio": 45000,
+     "recomendado": true
+    },
+    {
+     "seccion": "Mazorcas",
+     "nombre": "Mazorca americana",
+     "precio": 16000
+    },
+    {
+     "seccion": "Mazorcas",
+     "nombre": "Mazorca gratinada",
+     "precio": 23000,
+     "descripcion": "Tocineta y queso mozzarella."
+    },
+    {
+     "seccion": "Mazorcas",
+     "nombre": "Mazorca especial",
+     "precio": 27000,
+     "descripcion": "Tocineta y pollo."
+    },
+    {
+     "seccion": "Mazorcas",
+     "nombre": "Mazorca Rinel's súper especial",
+     "precio": 35000,
+     "descripcion": "Pollo, tocineta, butifarra y chorizo."
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro sencillo",
+     "precio": 8000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro suizo",
+     "precio": 26000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro italosuizo",
+     "precio": 28000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro hawaiano",
+     "precio": 19500
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro italohawaiano",
+     "precio": 23000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro zambo",
+     "precio": 37500
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro minizambo",
+     "precio": 27000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro Rinel's",
+     "precio": 27500
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro pollo",
+     "precio": 23000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro con salchicha de pollo",
+     "precio": 16000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro ranchero",
+     "precio": 23000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro mexicano",
+     "precio": 14000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro combo",
+     "precio": 13500
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro Rinel's especial",
+     "precio": 29000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro suizo ranchero",
+     "precio": 32000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro italosuizo ranchero",
+     "precio": 33000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro suizo Rinel's",
+     "precio": 33000
+    },
+    {
+     "seccion": "Perros calientes",
+     "nombre": "Perro bacano",
+     "precio": 27000
+    },
+    {
+     "seccion": "Sándwiches",
+     "nombre": "Sándwich de jamón y queso",
+     "precio": 20000
+    },
+    {
+     "seccion": "Sándwiches",
+     "nombre": "Sándwich de pollo",
+     "precio": 23000
+    },
+    {
+     "seccion": "Sándwiches",
+     "nombre": "Sándwich de lomito",
+     "precio": 23000
+    },
+    {
+     "seccion": "Sándwiches",
+     "nombre": "Sándwich gratinado",
+     "precio": 20000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Lomito de cerdo",
+     "precio": 34500
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Carne asada",
+     "precio": 33000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Lomito",
+     "precio": 36500
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Matrimonio",
+     "precio": 40500
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Pechuga",
+     "precio": 25000,
+     "descripcion": "Pechuga: $25.000 a $34.000."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Pechuga gratinada",
+     "precio": 40000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Churrasco",
+     "precio": 40000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Punta gorda",
+     "precio": 37000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Chuleta",
+     "precio": 31000
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada",
+     "precio": 45000,
+     "descripcion": "De $45.000 a $60.000."
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada especial",
+     "precio": 50000
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada Rinel's súper especial",
+     "precio": 70000,
+     "descripcion": "Carne, pollo, butifarra, chorizo, suiza y maíz."
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada personal",
+     "precio": 35000
+    },
+    {
+     "seccion": "Chuzos",
+     "nombre": "Chuzo de pollo",
+     "precio": 27000,
+     "descripcion": "Con papas a la francesa o bollo."
+    },
+    {
+     "seccion": "Chuzos",
+     "nombre": "Chuzo combinado",
+     "precio": 25500,
+     "descripcion": "Con papas a la francesa o bollo. Butifarra y chorizo."
+    },
+    {
+     "seccion": "Chuzos",
+     "nombre": "Chuzo trifásico",
+     "precio": 27000,
+     "descripcion": "Con papas a la francesa o bollo."
+    },
+    {
+     "seccion": "Chuzos",
+     "nombre": "Chuzo cuatrifásico",
+     "precio": 28000,
+     "descripcion": "Con papas a la francesa o bollo."
+    },
+    {
+     "seccion": "Chuzos",
+     "nombre": "Chuzo mixto",
+     "precio": 31000,
+     "descripcion": "Con papas a la francesa o bollo. Pollo y carne."
+    },
+    {
+     "seccion": "Chuzos desgranados",
+     "nombre": "Desgranado pollo",
+     "precio": 25500,
+     "descripcion": "Con bollo $25.500; con papas a la francesa $33.000."
+    },
+    {
+     "seccion": "Chuzos desgranados",
+     "nombre": "Desgranado combinado",
+     "precio": 23500,
+     "descripcion": "Con bollo $23.500; con papas a la francesa $28.500. Butifarra y chorizo."
+    },
+    {
+     "seccion": "Chuzos desgranados",
+     "nombre": "Desgranado trifásico",
+     "precio": 24500,
+     "descripcion": "Con bollo $24.500; con papas a la francesa $30.000."
+    },
+    {
+     "seccion": "Chuzos desgranados",
+     "nombre": "Desgranado cuatrifásico",
+     "precio": 25500,
+     "descripcion": "Con bollo $25.500; con papas a la francesa $32.000."
+    },
+    {
+     "seccion": "Chuzos desgranados",
+     "nombre": "Desgranado mixto",
+     "precio": 25500,
+     "descripcion": "Con bollo $25.500; con papas a la francesa $34.500. Carne y pollo."
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Frappé",
+     "precio": 13000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de lulo",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de mora",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de maracuyá",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de milo",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Cerezada",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Limonada",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de naranja",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo de melón",
+     "precio": 10000
+    },
+    {
+     "seccion": "Jugos",
+     "nombre": "Jugo en leche deslactosada",
+     "precio": 13000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de bollo",
+     "precio": 5500
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de papas",
+     "precio": 7000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de papas McCain",
+     "precio": 9000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de ensalada",
+     "precio": 5500
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Tocineta",
+     "precio": 6500
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Jamón",
+     "precio": 6500
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Queso mozzarella",
+     "precio": 9000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Queso costeño",
+     "precio": 6000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Ranchera",
+     "precio": 7000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Suiza",
+     "precio": 8000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 350 ml",
+     "precio": 4500
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 400 ml",
+     "precio": 5000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Jugo Hit 200 ml",
+     "precio": 5000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 1 1/4 L",
+     "precio": 9000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Agua",
+     "precio": 3000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Agua saborizada",
+     "precio": 5000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Soda",
+     "precio": 5000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Soda michelada",
+     "precio": 10000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Coronita",
+     "precio": 6000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Águila Light",
+     "precio": 5000
+    }
+   ]
+  },
+  {
+   "id": "louis-pizza",
+   "nombre": "Louis Pizza",
+   "categorias": [
+    "pizzas",
+    "burgers"
+   ],
+   "tipo": "Pizzas · Asados · Hamburguesas · Helados",
+   "descripcion": "Pizzería desde 1991: pizzas en tamaño S, L y XL, asados, comidas rápidas, granizados y helados.",
+   "direccion": "Carrera 13 # 6A-21",
+   "telefono": "300 488 5910",
+   "whatsapp": "300 488 5910",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "16:00",
+     "cierra": "23:00"
+    }
+   ],
+   "verificado": false,
+   "redes": "https://www.instagram.com/louispizzacol/",
+   "creditoFotos": "@louispizzacol",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-09",
+   "logo": "res:logo_louis",
+   "fotos": [
+    "res:foto_louis"
+   ],
+   "menu": [
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza de 1 ingrediente",
+     "precio": 36000,
+     "descripcion": "S $36.000 · L $47.000 · XL $68.000. Jamón. pollo. champiñón. pepperoni. salami. chorizo. anchoa. atún. bocadillo. tocineta. piña. ranchera o tomate."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza de 2 ingredientes",
+     "precio": 40000,
+     "descripcion": "S $40.000 · L $51.000 · XL $72.000. Jamón y pollo. hawaiana. tocineta y ajo. pollo y champiñón. pollo y piña. pepperoni y chorizo y más."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza especial",
+     "precio": 49000,
+     "descripcion": "S $49.000 · L $62.000 · XL $83.000. Jamón. pollo. champiñón. ranchera. salami. cebolla. pimentón y chorizo.",
+     "recomendado": true,
+     "foto": "res:plato_louis_pizza_especial"
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza súper especial",
+     "precio": 52000,
+     "descripcion": "S $52.000 · L $69.000 · XL $87.000. Piña. jamón. pollo. champiñón. ranchera. salami. cebolla. pimentón y chorizo."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza napolitana",
+     "precio": 42000,
+     "descripcion": "S $42.000 · L $55.000 · XL $76.000. Albahaca. pasta de tomate. orégano y tomate."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza vegetariana",
+     "precio": 45000,
+     "descripcion": "S $45.000 · L $58.000 · XL $79.000. Champiñón. aceituna. ajo. cebolla. pimentón. tomate y orégano."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza mexicana",
+     "precio": 42000,
+     "descripcion": "S $42.000 · L $55.000 · XL $76.000. Chile. carne molida. pimentón. cebolla y ajo."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza de frutas",
+     "precio": 42000,
+     "descripcion": "S $42.000 · L $55.000 · XL $76.000. Piña. uvas pasas. durazno. brevas. bocadillo y cereza."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza de jamón, pollo y champiñón",
+     "precio": 42000,
+     "descripcion": "S $42.000 · L $55.000 · XL $76.000."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza de carnes frías",
+     "precio": 52000,
+     "descripcion": "S $52.000 · L $66.000 · XL $87.000. Pepperoni. jamón. chorizo. ranchera. tocineta y salami."
+    },
+    {
+     "seccion": "Pizzas",
+     "nombre": "Pizza personal (2 ingredientes)",
+     "precio": 18000
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Churrasco",
+     "precio": 42000,
+     "descripcion": "400 g, papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Carne punta gorda",
+     "precio": 42000,
+     "descripcion": "400 g, papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Carne asada",
+     "precio": 36000,
+     "descripcion": "300 g, papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Pechuga a la plancha",
+     "precio": 34000,
+     "descripcion": "300 g, papa criolla o francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Pincho de pollo",
+     "precio": 32000,
+     "descripcion": "300 g, papa criolla o francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Pincho mixto",
+     "precio": 36000,
+     "descripcion": "350 g de carne, pechuga y chorizo, papa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Costillitas de cerdo ahumadas",
+     "precio": 36000,
+     "descripcion": "400 g, yuca frita o papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Lomito de cerdo BBQ",
+     "precio": 36000,
+     "descripcion": "350 g, yuca frita o papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Alitas o muslitos de pollo BBQ",
+     "precio": 29000,
+     "descripcion": "300 g, papa criolla o francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Chicharrón",
+     "precio": 34000,
+     "descripcion": "300 g, yuca frita o papa francesa y ensalada.",
+     "recomendado": true,
+     "foto": "res:plato_louis_chicharron"
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Sobrebarriga",
+     "precio": 36000,
+     "descripcion": "300 g, papa francesa y ensalada."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Picada tradicional",
+     "precio": 35000,
+     "descripcion": "Cerdo, pollo, chicharrón, ranchera, papa francesa y ensalada. 1 persona $35.000; 2 personas $60.000."
+    },
+    {
+     "seccion": "Asados",
+     "nombre": "Picada criolla",
+     "precio": 35000,
+     "descripcion": "Papa criolla, chicharrón, oreja de cerdo, longaniza y ensalada. 1 persona $35.000; 2 personas $60.000."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Salchipollo",
+     "precio": 28000,
+     "descripcion": "Salchicha ranchera, pollo, papa francesa, ensalada y queso."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Salchipapa",
+     "precio": 24000,
+     "descripcion": "Salchicha ranchera, papa francesa, ensalada y queso."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Choripapa",
+     "precio": 24000,
+     "descripcion": "Chorizo, papa francesa, ensalada y queso."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Lasaña",
+     "precio": 22000
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Mazorca americana Louis",
+     "precio": 30000,
+     "descripcion": "Mazorca, tocineta, pollo, salsa de piña, queso mozzarella, jamón y papa ripio."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Shawarma",
+     "precio": 22000,
+     "descripcion": "Carne a la brasa, trocitos de verduras y salsa."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Hamburguesa de carne",
+     "precio": 24000,
+     "descripcion": "Con papas a la francesa."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Hamburguesa de pollo",
+     "precio": 24000,
+     "descripcion": "Con papas a la francesa."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Hamburguesa especial",
+     "precio": 28000,
+     "descripcion": "Carne de res y pollo, con papas a la francesa."
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Perro ranchero",
+     "precio": 16000
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Perro suizo",
+     "precio": 20000
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Perro especial",
+     "precio": 24000
+    },
+    {
+     "seccion": "Comidas rápidas",
+     "nombre": "Sándwich cubano",
+     "precio": 26000
+    },
+    {
+     "seccion": "Combos",
+     "nombre": "Combo infantil",
+     "precio": 22000,
+     "descripcion": "Nuggets, papas francesas, helado y granizado o gaseosa."
+    },
+    {
+     "seccion": "Combos",
+     "nombre": "Combo #4",
+     "precio": 32000,
+     "descripcion": "Hamburguesa, papas francesas, helado y gaseosa."
+    },
+    {
+     "seccion": "Combos",
+     "nombre": "Combo #5",
+     "precio": 34000,
+     "descripcion": "Sándwich cubano, papas francesas, helado y gaseosa."
+    },
+    {
+     "seccion": "Combos",
+     "nombre": "Combo #6",
+     "precio": 40000,
+     "descripcion": "Pizza mini de dos ingredientes, dos gaseosas, dos porciones de helado y papitas."
+    },
+    {
+     "seccion": "Granizados y jugos",
+     "nombre": "Granizado de maracuyá, fresa, limón o corozo",
+     "precio": 9000
+    },
+    {
+     "seccion": "Granizados y jugos",
+     "nombre": "Limonada cerezada",
+     "precio": 11000
+    },
+    {
+     "seccion": "Granizados y jugos",
+     "nombre": "Limonada de coco",
+     "precio": 12000
+    },
+    {
+     "seccion": "Granizados y jugos",
+     "nombre": "Granizado de café o Milo",
+     "precio": 11000
+    },
+    {
+     "seccion": "Granizados y jugos",
+     "nombre": "Jugo natural (zanahoria, corozo, maracuyá o limonada)",
+     "precio": 9000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Banana split",
+     "precio": 22000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Ensalada de frutas",
+     "precio": 18000,
+     "recomendado": true,
+     "foto": "res:plato_louis_ensalada_frutas"
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Capucrema",
+     "precio": 18000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Helado sencillo",
+     "precio": 15000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Frutas con yogurt",
+     "precio": 16000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Malteada",
+     "precio": 18000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Brownie con helado",
+     "precio": 15000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Cholao valluno",
+     "precio": 18000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Fresas con crema y helado",
+     "precio": 22000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Payasito o ratón",
+     "precio": 16000
+    },
+    {
+     "seccion": "Helados y postres",
+     "nombre": "Porción de helado",
+     "precio": 7000
+    },
+    {
+     "seccion": "Adicionales",
+     "nombre": "Porción de papas francesas",
+     "precio": 7000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Coca-Cola 1,5 L",
+     "precio": 10000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Gaseosa 400 ml",
+     "precio": 4500
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Kola Román 1,5 L",
+     "precio": 10000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Soda Bretaña",
+     "precio": 4500
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Coronita",
+     "precio": 5000
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Club Colombia",
+     "precio": 5500
+    },
+    {
+     "seccion": "Bebidas",
+     "nombre": "Águila Light",
+     "precio": 4500
+    }
+   ]
+  },
+  {
+   "id": "comidas-rapidas-el-sitio",
+   "nombre": "Comidas Rápidas El Sitio",
+   "categorias": [
+    "burgers",
+    "perros",
+    "salchipapas"
+   ],
+   "tipo": "Perros · Hamburguesas · Salchipapas · Asados",
+   "descripcion": "Perros, hamburguesas, picadas, salchipapas, patacones, chuzos y costillas BBQ. Pedidos por WhatsApp al 304 400 6489 o al 324 520 8978.",
+   "direccion": "Carrera 1 # 4 bis-65",
+   "barrio": "Nueva Esperanza",
+   "telefono": "324 520 8978",
+   "whatsapp": "304 400 6489",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "18:00",
+     "cierra": "23:00"
+    }
+   ],
+   "verificado": true,
+   "domicilio": true,
+   "cocinaOculta": true,
+   "redes": "https://www.instagram.com/el__sitio/",
+   "agregado": "2026-12-08",
+   "actualizado": "2026-12-07",
+   "logo": "res:logo_elsitio",
+   "fotos": [
+    "res:foto_elsitio"
+   ],
+   "menu": [
+    {
+     "seccion": "Perros",
+     "nombre": "Perro sencillo",
+     "precio": 8000,
+     "descripcion": "Salchicha, queso mozzarella, salsa de piña, cebolla, papitas chip y salsa."
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Perro italiano",
+     "precio": 12000,
+     "descripcion": "Salchicha asada, queso mozzarella, salsa de piña, lechuga, maíz tierno, tocineta, cebolla, papitas chip y salsa."
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Perro escocés",
+     "precio": 15000,
+     "descripcion": "Salchicha asada, queso mozzarella, salsa de piña, lechuga, maíz tierno, tocineta, cebolla, carne, pollo, papitas chip y salsa."
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Perro doble salchicha",
+     "precio": 13000,
+     "descripcion": "Dos salchichas, queso mozzarella, salsa de piña, cebolla, papitas chip y salsa."
+    },
+    {
+     "seccion": "Perros",
+     "nombre": "Chuzopan",
+     "precio": 15000,
+     "descripcion": "Carne, pollo, tocineta, chorizo, maíz tierno, queso mozzarella, cebolla y salsa."
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa sencilla",
+     "precio": 13000,
+     "descripcion": "Carne, queso mozzarella, cebolla caramelizada y salsa tártara de la casa. Incluye papas fritas."
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa con chorizo",
+     "precio": 15000,
+     "descripcion": "Carne, chorizo, queso mozzarella, cebolla caramelizada y salsa tártara de la casa. Incluye papas fritas."
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa doble",
+     "precio": 20000,
+     "descripcion": "Doble carne, tocineta, queso mozzarella, cebolla caramelizada y salsa tártara de la casa. Incluye papas fritas."
+    },
+    {
+     "seccion": "Hamburguesas",
+     "nombre": "Hamburguesa especial",
+     "precio": 25000,
+     "descripcion": "Carne, tocineta, chorizo, maíz tierno, queso mozzarella, cebolla caramelizada y salsa tártara de la casa. Incluye papas fritas."
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada personal",
+     "precio": 20000
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada para dos",
+     "precio": 35000
+    },
+    {
+     "seccion": "Picadas",
+     "nombre": "Picada familiar",
+     "precio": 60000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa personal",
+     "precio": 15000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa para dos",
+     "precio": 25000
+    },
+    {
+     "seccion": "Salchipapas",
+     "nombre": "Salchipapa familiar",
+     "precio": 45000
+    },
+    {
+     "seccion": "Chuzos y asados",
+     "nombre": "Chuzo de pollo",
+     "precio": 10000,
+     "descripcion": "Con papas fritas, patacón y ensalada.",
+     "recomendado": true,
+     "foto": "res:plato_elsitio_chuzo"
+    },
+    {
+     "seccion": "Chuzos y asados",
+     "nombre": "Pechuga asada",
+     "precio": 22000,
+     "descripcion": "Con papas fritas, patacón y ensalada."
+    },
+    {
+     "seccion": "Chuzos y asados",
+     "nombre": "Pechuga gratinada",
+     "precio": 27000,
+     "descripcion": "Con queso mozzarella y tocineta, papas fritas, patacón y ensalada."
+    },
+    {
+     "seccion": "Patacones",
+     "nombre": "Patacón sencillo",
+     "precio": 15000,
+     "descripcion": "Carne, pollo, queso mozzarella y queso costeño."
+    },
+    {
+     "seccion": "Patacones",
+     "nombre": "Patacón especial",
+     "precio": 20000,
+     "descripcion": "Carne, pollo, chorizo, butifarra, queso mozzarella, maíz tierno, tocineta y queso costeño."
+    },
+    {
+     "seccion": "Costillas BBQ",
+     "nombre": "Costilla BBQ ½ libra",
+     "precio": 20000,
+     "descripcion": "Media libra de costilla de cerdo con papas fritas, patacón y ensalada."
+    },
+    {
+     "seccion": "Costillas BBQ",
+     "nombre": "Costilla BBQ 1 libra",
+     "precio": 30000,
+     "descripcion": "Una libra de costilla de cerdo con papas fritas, patacón y ensalada."
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Hamburguesa con papas",
+     "precio": 0,
+     "descripcion": "Pregunta cuál es y su precio por WhatsApp. Todas sus hamburguesas incluyen papas.",
+     "recomendado": true,
+     "foto": "res:plato_elsitio_hamburguesa"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Patacón",
+     "precio": 0,
+     "descripcion": "Pregunta cuál es y su precio por WhatsApp.",
+     "foto": "res:plato_elsitio_patacon"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Picada con queso y tocineta",
+     "precio": 0,
+     "descripcion": "Pregunta el tamaño y el precio por WhatsApp.",
+     "foto": "res:plato_elsitio_picada"
+    }
+   ]
+  },
+  {
+   "id": "chilli-bliss",
+   "nombre": "Chilli Bliss",
+   "categorias": [
+    "dulces"
+   ],
+   "tipo": "Frutas enchiladas · Gomitas · Micheladas",
+   "descripcion": "Dulce, picante y delicioso: frutas enchiladas, gomitas enchiladas, combos y micheladas. En temporada de clases atiende en la Universidad de La Guajira.",
+   "direccion": "Calle 15 # 16-05",
+   "telefono": "324 668 0312",
+   "whatsapp": "324 668 0312",
+   "horario": [
+    {
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "abre": "15:00",
+     "cierra": "21:30"
+    }
+   ],
+   "verificado": true,
+   "domicilio": true,
+   "aviso": "Dirección temporal por vacaciones",
+   "agregado": "2026-12-09",
+   "actualizado": "2026-12-09",
+   "logo": "res:logo_chillibliss",
+   "fotos": [
+    "res:foto_chillibliss"
+   ],
+   "menu": [
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Manzana 8 oz",
+     "precio": 6000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Mango pequeño 8 oz",
+     "precio": 6000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Mango grande 12 oz",
+     "precio": 9000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Fresas 8 oz",
+     "precio": 7000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Uvas 8 oz",
+     "precio": 9000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Sandía 8 oz",
+     "precio": 7000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Piña 8 oz",
+     "precio": 6000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Mamón 8 oz",
+     "precio": 7000
+    },
+    {
+     "seccion": "Frutas enchiladas",
+     "nombre": "Mamón grande 12 oz",
+     "precio": 12000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Gomitas sencillas (50 g)",
+     "precio": 5000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Gomitas medianas (100 g)",
+     "precio": 7000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Gomitas grandes (2 tipos)",
+     "precio": 10000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Gomitas mixtas especiales",
+     "precio": 15000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Gomitas mixtas con Takis",
+     "precio": 18000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Bandeja de gomitas x3",
+     "precio": 20000
+    },
+    {
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Bandeja de gomitas x4",
+     "precio": 28500
+    },
+    {
+     "seccion": "Combinaciones de frutas",
+     "nombre": "2 frutas 12 oz",
+     "precio": 11000
+    },
+    {
+     "seccion": "Combinaciones de frutas",
+     "nombre": "3 frutas 24 oz",
+     "precio": 18000
+    },
+    {
+     "seccion": "Combinaciones de frutas",
+     "nombre": "4 frutas 32 oz",
+     "precio": 27500
+    },
+    {
+     "seccion": "Combos favoritos",
+     "nombre": "1 fruta + gomitas sencillas 12 oz",
+     "precio": 12000
+    },
+    {
+     "seccion": "Combos favoritos",
+     "nombre": "2 frutas + gomitas sencillas 20 oz",
+     "precio": 17000,
+     "descripcion": "¡El más vendido!"
+    },
+    {
+     "seccion": "Combos favoritos",
+     "nombre": "2 frutas + gomitas medianas 24 oz",
+     "precio": 20000
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Bandeja de gomitas enchiladas",
+     "precio": 0,
+     "descripcion": "Gomitas surtidas con chile y tajín, con chamoy al centro. Pregunta el precio por WhatsApp.",
+     "recomendado": true,
+     "foto": "res:plato_chillibliss_bandeja_gomitas"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Mango biche enchilado",
+     "precio": 0,
+     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
+     "foto": "res:plato_chillibliss_mango_biche"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Manzana verde con chamoy",
+     "precio": 0,
+     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
+     "foto": "res:plato_chillibliss_manzana_chamoy"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Vaso de mango y manzana enchilado",
+     "precio": 0,
+     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
+     "foto": "res:plato_chillibliss_vaso_mango_manzana"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Vaso enchilado con gomitas",
+     "precio": 0,
+     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
+     "recomendado": true,
+     "foto": "res:plato_chillibliss_vaso_gomitas"
+    },
+    {
+     "seccion": "Fotos de sus productos",
+     "nombre": "Bandeja mixta de fruta y gomitas",
+     "precio": 0,
+     "descripcion": "Pregunta el precio por WhatsApp.",
+     "foto": "res:plato_chillibliss_bandeja_mixta"
+    }
+   ]
+  }
+ ],
+ "promociones": [],
+ "instagram": "pacomermaicao"
+}
