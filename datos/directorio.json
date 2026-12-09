@@ -2077,7 +2077,8 @@
     {
      "seccion": "Frutas enchiladas",
      "nombre": "Manzana 8 oz",
-     "precio": 6000
+     "precio": 6000,
+     "foto": "res:plato_chillibliss_manzana_chamoy"
     },
     {
      "seccion": "Frutas enchiladas",
@@ -2152,12 +2153,17 @@
     {
      "seccion": "Gomitas enchiladas",
      "nombre": "Bandeja de gomitas x4",
-     "precio": 28500
+     "precio": 28500,
+     "descripcion": "Bandeja grande, toda de gomitas enchiladas, con chamoy al centro.",
+     "recomendado": true,
+     "foto": "res:plato_chillibliss_bandeja_gomitas"
     },
     {
      "seccion": "Combinaciones de frutas",
      "nombre": "2 frutas 12 oz",
-     "precio": 11000
+     "precio": 11000,
+     "descripcion": "Mango y manzana enchilados.",
+     "foto": "res:plato_chillibliss_vaso_mango_manzana"
     },
     {
      "seccion": "Combinaciones de frutas",
@@ -2172,7 +2178,9 @@
     {
      "seccion": "Combos favoritos",
      "nombre": "1 fruta + gomitas sencillas 12 oz",
-     "precio": 12000
+     "precio": 12000,
+     "recomendado": true,
+     "foto": "res:plato_chillibliss_vaso_gomitas"
     },
     {
      "seccion": "Combos favoritos",
@@ -2186,47 +2194,17 @@
      "precio": 20000
     },
     {
-     "seccion": "Fotos de sus productos",
-     "nombre": "Bandeja de gomitas enchiladas",
-     "precio": 0,
-     "descripcion": "Gomitas surtidas con chile y tajín, con chamoy al centro. Pregunta el precio por WhatsApp.",
-     "recomendado": true,
-     "foto": "res:plato_chillibliss_bandeja_gomitas"
-    },
-    {
-     "seccion": "Fotos de sus productos",
+     "seccion": "Frutas enchiladas",
      "nombre": "Mango biche enchilado",
-     "precio": 0,
-     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
+     "precio": 6000,
+     "descripcion": "Pequeño $6.000 · grande $9.000.",
      "foto": "res:plato_chillibliss_mango_biche"
     },
     {
-     "seccion": "Fotos de sus productos",
-     "nombre": "Manzana verde con chamoy",
-     "precio": 0,
-     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
-     "foto": "res:plato_chillibliss_manzana_chamoy"
-    },
-    {
-     "seccion": "Fotos de sus productos",
-     "nombre": "Vaso de mango y manzana enchilado",
-     "precio": 0,
-     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
-     "foto": "res:plato_chillibliss_vaso_mango_manzana"
-    },
-    {
-     "seccion": "Fotos de sus productos",
-     "nombre": "Vaso enchilado con gomitas",
-     "precio": 0,
-     "descripcion": "Pregunta el precio y el tamaño por WhatsApp.",
-     "recomendado": true,
-     "foto": "res:plato_chillibliss_vaso_gomitas"
-    },
-    {
-     "seccion": "Fotos de sus productos",
-     "nombre": "Bandeja mixta de fruta y gomitas",
-     "precio": 0,
-     "descripcion": "Pregunta el precio por WhatsApp.",
+     "seccion": "Gomitas enchiladas",
+     "nombre": "Bandeja grande de frutas y gomitas",
+     "precio": 27500,
+     "descripcion": "Frutas enchiladas y gomitas en bandeja grande.",
      "foto": "res:plato_chillibliss_bandeja_mixta"
     }
    ]
