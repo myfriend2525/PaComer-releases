@@ -2,7 +2,7 @@
 
 La guía de comida de Maicao para Android.
 
-- **Descargar:** https://myfriend2525.github.io/PaComer-releases/
+- **Descargar:** https://pacomermaicao.vercel.app/
 - **Última versión:** [PaComer.apk](https://github.com/myfriend2525/PaComer-releases/releases/latest/download/PaComer.apk)
 
 La app revisa este repositorio para avisar cuando hay una versión nueva.
