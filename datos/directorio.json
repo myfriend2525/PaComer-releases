@@ -259,6 +259,8 @@
    "creditoFotos": "Asadero Cali Pollo",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-09",
+   "lat": 11.380457,
+   "lng": -72.243371,
    "logo": "res:logo_calipollos",
    "fotos": [
     "res:foto_calipollos"
@@ -488,6 +490,8 @@
    "redes": "https://vinapp.co/aroma-cafe-kepein",
    "agregado": "2026-12-09",
    "actualizado": "2026-12-09",
+   "lat": 11.372336,
+   "lng": -72.240256,
    "logo": "res:logo_aromacafe",
    "fotos": [
     "res:foto_aromacafe"
@@ -923,6 +927,8 @@
    "redes": "https://www.instagram.com/lacasaderinels/",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-09",
+   "lat": 11.369849,
+   "lng": -72.240505,
    "logo": "res:logo_rinels",
    "menu": [
     {
@@ -1473,6 +1479,8 @@
    "creditoFotos": "@louispizzacol",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-09",
+   "lat": 11.373424,
+   "lng": -72.239652,
    "logo": "res:logo_louis",
    "fotos": [
     "res:foto_louis"
@@ -1881,6 +1889,8 @@
    "redes": "https://www.instagram.com/el__sitio/",
    "agregado": "2026-12-08",
    "actualizado": "2026-12-07",
+   "lat": 11.37346,
+   "lng": -72.22504,
    "logo": "res:logo_elsitio",
    "fotos": [
     "res:foto_elsitio"
@@ -2069,6 +2079,8 @@
    "aviso": "Dirección temporal por vacaciones",
    "agregado": "2026-12-09",
    "actualizado": "2026-12-09",
+   "lat": 11.379061,
+   "lng": -72.243121,
    "logo": "res:logo_chillibliss",
    "fotos": [
     "res:foto_chillibliss"
